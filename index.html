@@ -53,10 +53,10 @@
                     </svg>
                 </div>
                 <span class="text-xl font-bold tracking-tight text-white">OpenDRP</span>
-                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-brand-500 border border-brand-500/30">AGPL-3.0</span>
+                <span class="hidden sm:inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-brand-500 border border-brand-500/30">AGPL-3.0</span>
             </div>
 
-            <nav aria-label="Main navigation" class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-400">
+            <nav aria-label="Main navigation" class="hidden lg:flex items-center space-x-6 text-sm font-medium text-slate-400">
                 <a href="#features" class="hover:text-slate-100 transition">Features</a>
                 <a href="#install" class="hover:text-slate-100 transition">Install</a>
                 <a href="https://github.com/OpenDRP/opendrp/tree/main/docs" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Docs</a>
@@ -64,7 +64,7 @@
                 <a href="https://github.com/OpenDRP/opendrp/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Security</a>
             </nav>
 
-            <div class="flex items-center space-x-4">
+            <div class="flex items-center space-x-2 sm:space-x-4">
                 <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" aria-label="Telegram community" class="text-slate-400 hover:text-slate-100 transition flex items-center space-x-1.5 text-sm font-medium">
                     <svg aria-hidden="true" focusable="false" class="w-5 h-5 fill-current" viewBox="0 0 24 24">
                         <path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.56 8.16l-1.97 9.28c-.15.67-.54.83-1.1.52l-3.02-2.22-1.46 1.4c-.16.16-.3.3-.61.3l.21-3.05 5.56-5.02c.24-.22-.05-.34-.37-.13l-6.87 4.33-2.96-.92c-.64-.2-.65-.64.13-.95l11.57-4.46c.53-.19 1 .13.82.92z"/>
@@ -191,6 +191,85 @@
                     <p class="text-slate-400 text-sm leading-relaxed">Prometheus metrics at <code class="text-brand-500">/api/v1/metrics</code>, nightly retention sweeps, and <code class="text-brand-500">make backup</code> with restore checks in CI. New sources register as data through the modules API, without changing the core.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-xs font-bold text-brand-500 tracking-wider uppercase mb-2">Architecture</h2>
+                <p class="text-3xl font-extrabold text-white">Core and Connectors</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-[1fr_auto_1.1fr_auto_1fr] gap-6 items-center">
+                <!-- Connectors -->
+                <div class="space-y-3">
+                    <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Connectors</p>
+                    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                        <span class="block font-semibold text-slate-100 text-sm">dnstwist</span>
+                        <span class="text-xs text-slate-400">Look-alike domains</span>
+                    </div>
+                    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                        <span class="block font-semibold text-slate-100 text-sm">Shodan &amp; Netlas</span>
+                        <span class="text-xs text-slate-400">Certificates, titles, favicons</span>
+                    </div>
+                    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                        <span class="block font-semibold text-slate-100 text-sm">Have I Been Pwned</span>
+                        <span class="text-xs text-slate-400">Breach leaks</span>
+                    </div>
+                    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                        <span class="block font-semibold text-slate-100 text-sm">VirusTotal &amp; RDAP</span>
+                        <span class="text-xs text-slate-400">DNS evidence and expiry</span>
+                    </div>
+                </div>
+
+                <!-- Link to core -->
+                <div class="hidden lg:flex flex-col items-center text-brand-500 text-xs font-medium text-center">
+                    <span class="text-2xl leading-none" aria-hidden="true">&harr;</span>
+                    <span class="mt-2 text-slate-400">HTTP with a<br>revocable token</span>
+                </div>
+
+                <!-- Core -->
+                <div class="bg-slate-950 border-2 border-brand-500/40 rounded-2xl p-6 shadow-lg shadow-brand-500/10">
+                    <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-1">Core</p>
+                    <h3 class="text-xl font-bold text-white mb-4">FastAPI backend</h3>
+                    <ul class="text-sm text-slate-300 space-y-2">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-brand-500 mr-2.5"></span>State and asset inventory</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-brand-500 mr-2.5"></span>Authorization (RBAC, TOTP MFA)</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-brand-500 mr-2.5"></span>Validation and deduplication</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-brand-500 mr-2.5"></span>Scheduling and reports</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-brand-500 mr-2.5"></span>Alerts and audit logs</li>
+                    </ul>
+                </div>
+
+                <!-- Link to infrastructure -->
+                <div class="hidden lg:flex flex-col items-center text-brand-500 text-xs font-medium text-center">
+                    <span class="text-2xl leading-none" aria-hidden="true">&harr;</span>
+                    <span class="mt-2 text-slate-400">Internal<br>network</span>
+                </div>
+
+                <!-- Infrastructure -->
+                <div class="space-y-3">
+                    <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Infrastructure</p>
+                    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                        <span class="block font-semibold text-slate-100 text-sm">PostgreSQL 17</span>
+                        <span class="text-xs text-slate-400">Primary data store</span>
+                    </div>
+                    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                        <span class="block font-semibold text-slate-100 text-sm">Redis</span>
+                        <span class="text-xs text-slate-400">Cache and coordination</span>
+                    </div>
+                    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+                        <span class="block font-semibold text-slate-100 text-sm">React SPA</span>
+                        <span class="text-xs text-slate-400">Web interface</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-center text-sm text-slate-400 mt-10 max-w-3xl mx-auto leading-relaxed">
+                Each connector runs as an independent container. New data sources register through the modules API, so the core does not change when a source is added.
+            </p>
         </div>
     </section>
 
