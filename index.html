@@ -5,51 +5,50 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OpenDRP — Open Source Digital Risk Protection Platform</title>
     <meta name="description" content="Self-hosted Digital Risk Protection platform for monitoring domains, IP addresses, breach leaks, and brand assets under full data sovereignty.">
-    
+    <link rel="canonical" href="https://opendrp.dev/">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <meta name="theme-color" content="#020617">
+
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="OpenDRP">
     <meta property="og:url" content="https://opendrp.dev/">
     <meta property="og:title" content="OpenDRP — Open Source Digital Risk Protection Platform">
     <meta property="og:description" content="Self-hosted Digital Risk Protection platform for monitoring domains, breach leaks, and brand assets.">
-    
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#ecfdf5',
-                            100: '#d1fae5',
-                            500: '#10b981',
-                            600: '#059669',
-                            700: '#047857',
-                            900: '#064e3b',
-                        }
-                    }
-                }
-            }
-        }
+    <meta property="og:image" content="https://opendrp.dev/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OpenDRP — Open Source Digital Risk Protection Platform">
+    <meta name="twitter:description" content="Self-hosted Digital Risk Protection platform for monitoring domains, breach leaks, and brand assets.">
+    <meta name="twitter:image" content="https://opendrp.dev/assets/og-image.png">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "OpenDRP",
+        "description": "Self-hosted Digital Risk Protection platform for monitoring domains, IP addresses, breach leaks, and brand assets.",
+        "url": "https://opendrp.dev/",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Linux, Docker",
+        "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
     </script>
-    <!-- Inter Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        code, pre { font-family: 'JetBrains Mono', monospace; }
-    </style>
+
+    <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="bg-slate-950 text-slate-100 antialiased selection:bg-brand-500 selection:text-white">
+
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:bg-brand-500 focus:text-slate-950 focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">Skip to content</a>
 
     <!-- Header / Navbar -->
     <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <div class="flex items-center space-x-3">
                 <div class="w-9 h-9 rounded-xl bg-brand-500 flex items-center justify-center shadow-lg shadow-brand-500/20">
-                    <svg class="w-5 h-5 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+                    <svg aria-hidden="true" focusable="false" class="w-5 h-5 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                     </svg>
                 </div>
@@ -57,15 +56,23 @@
                 <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-brand-500 border border-brand-500/30">AGPL-3.0</span>
             </div>
 
+            <nav aria-label="Main navigation" class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-400">
+                <a href="#features" class="hover:text-slate-100 transition">Features</a>
+                <a href="#install" class="hover:text-slate-100 transition">Install</a>
+                <a href="https://github.com/OpenDRP/opendrp/tree/main/docs" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Docs</a>
+                <a href="https://github.com/OpenDRP/opendrp/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Changelog</a>
+                <a href="https://github.com/OpenDRP/opendrp/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Security</a>
+            </nav>
+
             <div class="flex items-center space-x-4">
-                <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-slate-100 transition flex items-center space-x-1.5 text-sm font-medium">
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" aria-label="Telegram community" class="text-slate-400 hover:text-slate-100 transition flex items-center space-x-1.5 text-sm font-medium">
+                    <svg aria-hidden="true" focusable="false" class="w-5 h-5 fill-current" viewBox="0 0 24 24">
                         <path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.56 8.16l-1.97 9.28c-.15.67-.54.83-1.1.52l-3.02-2.22-1.46 1.4c-.16.16-.3.3-.61.3l.21-3.05 5.56-5.02c.24-.22-.05-.34-.37-.13l-6.87 4.33-2.96-.92c-.64-.2-.65-.64.13-.95l11.57-4.46c.53-.19 1 .13.82.92z"/>
                     </svg>
                     <span class="hidden sm:inline">Community</span>
                 </a>
                 <a href="https://github.com/OpenDRP/opendrp" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold px-4 py-2 rounded-lg border border-slate-700 transition flex items-center space-x-2">
-                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                    <svg aria-hidden="true" focusable="false" class="w-4 h-4 fill-current" viewBox="0 0 24 24">
                         <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
                     </svg>
                     <span>GitHub</span>
@@ -74,6 +81,7 @@
         </div>
     </header>
 
+    <main id="main">
     <!-- Hero Section -->
     <section class="relative pt-20 pb-20 md:pt-28 md:pb-28 overflow-hidden">
         <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-500/10 blur-[120px] rounded-full pointer-events-none"></div>
@@ -95,82 +103,99 @@
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="https://github.com/OpenDRP/opendrp" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-brand-500 hover:bg-brand-600 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-lg shadow-brand-500/20 transition flex items-center justify-center space-x-3">
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <svg aria-hidden="true" focusable="false" class="w-5 h-5 fill-current" viewBox="0 0 24 24">
                         <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
                     </svg>
                     <span>View Repository on GitHub</span>
                 </a>
 
                 <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-slate-100 font-semibold px-8 py-4 rounded-xl border border-slate-800 transition flex items-center justify-center space-x-3">
-                    <svg class="w-5 h-5 fill-current text-blue-400" viewBox="0 0 24 24">
+                    <svg aria-hidden="true" focusable="false" class="w-5 h-5 fill-current text-blue-400" viewBox="0 0 24 24">
                         <path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.56 8.16l-1.97 9.28c-.15.67-.54.83-1.1.52l-3.02-2.22-1.46 1.4c-.16.16-.3.3-.61.3l.21-3.05 5.56-5.02c.24-.22-.05-.34-.37-.13l-6.87 4.33-2.96-.92c-.64-.2-.65-.64.13-.95l11.57-4.46c.53-.19 1 .13.82.92z"/>
                     </svg>
                     <span>Join Telegram Group</span>
                 </a>
             </div>
 
-            <div class="mt-12 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-500 font-medium">
-                <span class="flex items-center"><svg class="w-4 h-4 text-brand-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>FastAPI & React SPA</span>
-                <span class="flex items-center"><svg class="w-4 h-4 text-brand-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Stateless Connectors</span>
-                <span class="flex items-center"><svg class="w-4 h-4 text-brand-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Docker Compose Ready</span>
-                <span class="flex items-center"><svg class="w-4 h-4 text-brand-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>TOTP MFA & RBAC</span>
+            <div class="mt-12 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 font-medium">
+                <span class="flex items-center"><svg aria-hidden="true" focusable="false" class="w-4 h-4 text-brand-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>FastAPI &amp; React SPA</span>
+                <span class="flex items-center"><svg aria-hidden="true" focusable="false" class="w-4 h-4 text-brand-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Stateless Connectors</span>
+                <span class="flex items-center"><svg aria-hidden="true" focusable="false" class="w-4 h-4 text-brand-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Docker Compose Ready</span>
+                <span class="flex items-center"><svg aria-hidden="true" focusable="false" class="w-4 h-4 text-brand-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>TOTP MFA &amp; RBAC</span>
             </div>
         </div>
     </section>
 
     <!-- Key Features Section -->
-    <section class="py-20 bg-slate-900/50 border-y border-slate-800/80">
+    <section id="features" class="py-20 bg-slate-900/50 border-y border-slate-800/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-xs font-bold text-brand-500 tracking-wider uppercase mb-2">Core Capabilities</h2>
-                <p class="text-3xl font-extrabold text-white">Built for Security Teams & CISOs</p>
+                <p class="text-3xl font-extrabold text-white">Built for Security Teams &amp; CISOs</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Feature 1 -->
                 <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
                     <div class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center text-brand-500 mb-6 border border-slate-800">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg aria-hidden="true" focusable="false" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Phishing & Brand Protection</h3>
+                    <h3 class="text-xl font-bold text-white mb-3">Phishing &amp; Brand Protection</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Detect typosquatting and look-alike domains using first-party <code class="text-brand-500">dnstwist</code> and <code class="text-brand-500">shodan</code> connectors. Track SSL titles, favicons, and DNS mutations automatically.
+                        Detect typosquatting and look-alike domains with the <code class="text-brand-500">dnstwist</code> connector, and with optional <code class="text-brand-500">shodan</code> and <code class="text-brand-500">netlas</code> connectors for certificates, page titles and favicons. Brand keywords are monitored as assets.
                     </p>
                 </div>
 
                 <!-- Feature 2 -->
                 <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
                     <div class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center text-brand-500 mb-6 border border-slate-800">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg aria-hidden="true" focusable="false" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
                         </svg>
                     </div>
                     <h3 class="text-xl font-bold text-white mb-3">Breach Intelligence</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Integrates directly with Have I Been Pwned (HIBP) for monitored corporate domains and employee email accounts. Auto-resolves matched breach findings with canonical asset hierarchy.
+                        Checks monitored email accounts and domains against Have I Been Pwned (HIBP). Breach findings resolve to the matching asset, and domain lookups use HIBP's domain verification.
                     </p>
                 </div>
 
                 <!-- Feature 3 -->
                 <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
                     <div class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center text-brand-500 mb-6 border border-slate-800">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg aria-hidden="true" focusable="false" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
                         </svg>
                     </div>
                     <h3 class="text-xl font-bold text-white mb-3">Core + Connector Architecture</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        FastAPI application core handles state, authorization, deduplication, and scheduling. External data sources run as stateless containers communicating securely over HTTP API contract.
-                    </p>
+                    <p class="text-slate-400 text-sm leading-relaxed">The FastAPI core owns state, authorization, validation, deduplication, scheduling, alerts and audit logs. Each data source runs as an independent connector container that talks to the core over HTTP, with its own revocable token.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
+                    <h3 class="text-xl font-bold text-white mb-3">DNS Security</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">DNS records, registration expiry (RDAP), certificate transparency logs, live TLS probes and VirusTotal or Shodan evidence. Observed hosts can be promoted to assets after review, and certificates are checked for appearances on foreign addresses.</p>
+                </div>
+                <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
+                    <h3 class="text-xl font-bold text-white mb-3">Alerts, Reports and Schedules</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Email and Telegram alerts for new findings, retried independently per channel and recipient. Asynchronous PDF reports, UTC scan schedules, and expiry reminders for domains and certificates.</p>
+                </div>
+                <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
+                    <h3 class="text-xl font-bold text-white mb-3">Access Control and Audit</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Roles for admin, analyst and viewer. TOTP two-factor authentication, refresh-token rotation and login rate limiting. Structured JSON audit events for every sign-in, asset change and scan, ready for Elastic Security.</p>
+                </div>
+                <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
+                    <h3 class="text-xl font-bold text-white mb-3">Operations and Extensibility</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Prometheus metrics at <code class="text-brand-500">/api/v1/metrics</code>, nightly retention sweeps, and <code class="text-brand-500">make backup</code> with restore checks in CI. New sources register as data through the modules API, without changing the core.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Quick Start Section -->
-    <section class="py-20">
+    <section id="install" class="py-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
                 <h2 class="text-xs font-bold text-brand-500 tracking-wider uppercase mb-2">Deploy in Minutes</h2>
@@ -178,41 +203,58 @@
             </div>
 
             <div class="bg-slate-900 rounded-2xl border border-slate-800 p-6 shadow-2xl overflow-hidden">
-                <div class="flex items-center space-x-2 pb-4 border-b border-slate-800 text-xs text-slate-500 font-mono">
+                <div class="flex items-center space-x-2 pb-4 border-b border-slate-800 text-xs text-slate-400 font-mono">
                     <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
                     <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
                     <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
                     <span class="ml-2">bash — docker compose deployment</span>
                 </div>
 
-                <pre class="pt-6 pb-2 px-2 text-sm text-slate-200 overflow-x-auto leading-relaxed"><code><span class="text-slate-500"># 1. Clone the repository</span>
+                <pre class="pt-6 pb-2 px-2 text-sm text-slate-200 overflow-x-auto leading-relaxed"><code><span class="text-slate-400"># 1. Clone the repository</span>
 <span class="text-brand-500">git clone</span> https://github.com/OpenDRP/opendrp.git
 <span class="text-brand-500">cd</span> opendrp
 
-<span class="text-slate-500"># 2. Run automated setup wizard (generates CSPRNG secrets)</span>
+<span class="text-slate-400"># 2. Run automated setup wizard (generates CSPRNG secrets)</span>
 <span class="text-brand-500">python</span> setup.py
 
-<span class="text-slate-500"># 3. Spin up PostgreSQL 17, Redis, FastAPI backend & React SPA</span>
+<span class="text-slate-400"># 3. Spin up PostgreSQL 17, Redis, FastAPI backend &amp; React SPA</span>
 <span class="text-brand-500">make</span> up</code></pre>
             </div>
 
-            <p class="text-center text-xs text-slate-500 mt-6">
+            <p class="text-center text-xs text-slate-400 mt-6">
                 Requires Docker Engine with Compose v2.24+. Production environment enforces pinned releases, MFA for admins, and encrypted settings at rest.
             </p>
+
+            <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+                <a href="https://github.com/OpenDRP/opendrp/blob/main/docs/deployment.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
+                    <span class="block font-semibold text-slate-100 mb-1">Deployment guide</span>
+                    <span class="text-slate-400 text-xs">Production setup and verification</span>
+                </a>
+                <a href="https://github.com/OpenDRP/opendrp/blob/main/docs/api.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
+                    <span class="block font-semibold text-slate-100 mb-1">API reference</span>
+                    <span class="text-slate-400 text-xs">Routes, methods and required roles</span>
+                </a>
+                <a href="https://github.com/OpenDRP/opendrp/blob/main/docs/security.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
+                    <span class="block font-semibold text-slate-100 mb-1">Security model</span>
+                    <span class="text-slate-400 text-xs">What is enforced and what operators verify</span>
+                </a>
+            </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer class="bg-slate-950 border-t border-slate-800 py-12 text-slate-400 text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
             <div class="flex items-center space-x-3">
                 <div class="w-7 h-7 rounded-lg bg-brand-500 flex items-center justify-center">
-                    <svg class="w-4 h-4 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+                    <svg aria-hidden="true" focusable="false" class="w-4 h-4 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                     </svg>
                 </div>
                 <span class="font-bold text-white text-base">OpenDRP</span>
-                <span class="text-xs text-slate-500">© 2026 OpenDRP Project. AGPL-3.0 Licensed.</span>
+                <span class="text-xs text-slate-400">© 2026 OpenDRP Project. AGPL-3.0 Licensed.</span>
             </div>
 
             <div class="flex items-center space-x-6 text-xs font-medium">
