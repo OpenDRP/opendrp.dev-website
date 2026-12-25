@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OpenDRP — Open Source Digital Risk Protection Platform</title>
-    <meta name="description" content="Self-hosted Digital Risk Protection platform for monitoring domains, IP addresses, breach leaks, and brand assets under full data sovereignty.">
+    <title>OpenDRP — Self-Hosted Digital Risk Protection Platform</title>
+    <meta name="description" content="Monitor look-alike domains, DNS records and TLS certificates on your own infrastructure with OpenDRP.">
     <link rel="canonical" href="https://opendrp.dev/">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <meta name="theme-color" content="#020617">
@@ -13,26 +13,29 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="OpenDRP">
     <meta property="og:url" content="https://opendrp.dev/">
-    <meta property="og:title" content="OpenDRP — Open Source Digital Risk Protection Platform">
-    <meta property="og:description" content="Self-hosted Digital Risk Protection platform for monitoring domains, breach leaks, and brand assets.">
-    <meta property="og:image" content="https://opendrp.dev/assets/og-image.png">
+    <meta property="og:title" content="OpenDRP — Self-Hosted Digital Risk Protection Platform">
+    <meta property="og:description" content="Monitor look-alike domains, DNS records and TLS certificates on your own infrastructure with OpenDRP.">
+    <meta property="og:image" content="https://opendrp.dev/assets/og-image-0.12.2.png">
+    <meta property="og:image:alt" content="OpenDRP 0.12.2 — Self-hosted digital risk protection. Source available under ELv2.">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="OpenDRP — Open Source Digital Risk Protection Platform">
-    <meta name="twitter:description" content="Self-hosted Digital Risk Protection platform for monitoring domains, breach leaks, and brand assets.">
-    <meta name="twitter:image" content="https://opendrp.dev/assets/og-image.png">
+    <meta name="twitter:title" content="OpenDRP — Self-Hosted Digital Risk Protection Platform">
+    <meta name="twitter:description" content="Monitor look-alike domains, DNS records and TLS certificates on your own infrastructure with OpenDRP.">
+    <meta name="twitter:image" content="https://opendrp.dev/assets/og-image-0.12.2.png">
+    <meta name="twitter:image:alt" content="OpenDRP 0.12.2 — Self-hosted digital risk protection. Source available under ELv2.">
 
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "OpenDRP",
-        "description": "Self-hosted Digital Risk Protection platform for monitoring domains, IP addresses, breach leaks, and brand assets.",
+        "description": "Monitor look-alike domains, DNS records and TLS certificates on your own infrastructure with OpenDRP.",
         "url": "https://opendrp.dev/",
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "Linux, Docker",
-        "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+        "softwareVersion": "0.12.2",
+        "license": "https://github.com/OpenDRP/opendrp/blob/v0.12.2/LICENSE",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
     }
     </script>
@@ -45,37 +48,31 @@
 
     <!-- Header / Navbar -->
     <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-16 py-2 flex flex-wrap gap-2 items-center justify-between">
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <div class="w-9 h-9 rounded-xl bg-brand-500 flex items-center justify-center shadow-lg shadow-brand-500/20">
                     <svg aria-hidden="true" focusable="false" class="w-5 h-5 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                     </svg>
                 </div>
                 <span class="text-xl font-bold tracking-tight text-white">OpenDRP</span>
-                <span class="hidden sm:inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-brand-500 border border-brand-500/30">AGPL-3.0</span>
+                <a class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-brand-500 border border-brand-500/30 hover:text-white" href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/LICENSING.md">Source available · ELv2</a>
             </div>
 
-            <nav aria-label="Main navigation" class="hidden lg:flex items-center space-x-6 text-sm font-medium text-slate-400">
+            <nav aria-label="Main navigation" class="hidden lg:flex items-center space-x-4 text-sm font-medium text-slate-400">
                 <a href="https://demo.opendrp.dev" target="_blank" rel="noopener noreferrer" class="text-brand-500 hover:text-slate-100 transition">Live Demo</a>
                 <a href="#features" class="hover:text-slate-100 transition">Features</a>
                 <a href="#install" class="hover:text-slate-100 transition">Install</a>
-                <a href="https://github.com/OpenDRP/opendrp/tree/main/docs" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Docs</a>
-                <a href="https://github.com/OpenDRP/opendrp/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Changelog</a>
-                <a href="https://github.com/OpenDRP/opendrp/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Security</a>
+                <a href="https://github.com/OpenDRP/opendrp/tree/v0.12.2/docs" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Docs</a>
+                <a href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/CHANGELOG.md" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Changelog</a>
+                <a href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/SECURITY.md" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition">Security</a>
             </nav>
 
-            <div class="flex items-center space-x-2 sm:space-x-4">
-                <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" aria-label="Telegram community" class="text-slate-400 hover:text-slate-100 transition flex items-center space-x-1.5 text-sm font-medium">
-                    <svg aria-hidden="true" focusable="false" class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                        <path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.56 8.16l-1.97 9.28c-.15.67-.54.83-1.1.52l-3.02-2.22-1.46 1.4c-.16.16-.3.3-.61.3l.21-3.05 5.56-5.02c.24-.22-.05-.34-.37-.13l-6.87 4.33-2.96-.92c-.64-.2-.65-.64.13-.95l11.57-4.46c.53-.19 1 .13.82.92z"/>
-                    </svg>
-                    <span class="hidden sm:inline">Community</span>
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" aria-label="Telegram community" class="text-slate-400 hover:text-slate-100 transition flex items-center text-sm font-medium">
+                    <span>Telegram</span>
                 </a>
-                <a href="https://github.com/OpenDRP/opendrp" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold px-4 py-2 rounded-lg border border-slate-700 transition flex items-center space-x-2">
-                    <svg aria-hidden="true" focusable="false" class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
+                <a href="https://github.com/OpenDRP/opendrp" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold px-4 py-2 rounded-lg border border-slate-700 transition flex items-center">
                     <span>GitHub</span>
                 </a>
             </div>
@@ -85,7 +82,7 @@
     <main id="main">
     <!-- Hero Section -->
     <section class="relative pt-20 pb-20 md:pt-28 md:pb-28 overflow-hidden">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] max-w-full h-[600px] bg-brand-500/10 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
             <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs text-slate-300 mb-8">
@@ -93,13 +90,13 @@
                 <span>Self-Hosted Digital Risk Protection Platform</span>
             </div>
 
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-6 leading-[1.15]">
-                Complete Digital Risk Visibility <br class="hidden sm:inline">
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-emerald-300">Under Full Data Sovereignty</span>
+            <h1 class="text-4xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-[1.15]">
+                Monitor Your Domains <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-emerald-300">From Your Own Infrastructure</span>
             </h1>
 
             <p class="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto mb-10 leading-relaxed">
-                OpenDRP empowers security teams to monitor look-alike phishing domains, brand keywords, and credential breach leaks — keeping sensitive inventory strictly within your infrastructure.
+                Spot look-alike domains, track DNS changes and check TLS certificates. Keep your asset inventory on your own servers and choose which external services can receive lookup data.
             </p>
 
             <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
@@ -111,17 +108,11 @@
                     <span>Try Live Demo</span>
                 </a>
 
-                <a href="https://github.com/OpenDRP/opendrp" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-slate-100 font-semibold px-8 py-4 rounded-xl border border-slate-800 transition flex items-center justify-center space-x-3">
-                    <svg aria-hidden="true" focusable="false" class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
+                <a href="https://github.com/OpenDRP/opendrp" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-slate-100 font-semibold px-8 py-4 rounded-xl border border-slate-800 transition flex items-center justify-center">
                     <span>View on GitHub</span>
                 </a>
 
-                <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-slate-100 font-semibold px-8 py-4 rounded-xl border border-slate-800 transition flex items-center justify-center space-x-3">
-                    <svg aria-hidden="true" focusable="false" class="w-5 h-5 fill-current text-blue-400" viewBox="0 0 24 24">
-                        <path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.56 8.16l-1.97 9.28c-.15.67-.54.83-1.1.52l-3.02-2.22-1.46 1.4c-.16.16-.3.3-.61.3l.21-3.05 5.56-5.02c.24-.22-.05-.34-.37-.13l-6.87 4.33-2.96-.92c-.64-.2-.65-.64.13-.95l11.57-4.46c.53-.19 1 .13.82.92z"/>
-                    </svg>
+                <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-slate-100 font-semibold px-8 py-4 rounded-xl border border-slate-800 transition flex items-center justify-center">
                     <span>Join Telegram</span>
                 </a>
             </div>
@@ -153,7 +144,7 @@
                     </div>
                     <h3 class="text-xl font-bold text-white mb-3">Phishing &amp; Brand Protection</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Detect typosquatting and look-alike domains with the <code class="text-brand-500">dnstwist</code> connector, and with optional <code class="text-brand-500">shodan</code> and <code class="text-brand-500">netlas</code> connectors for certificates, page titles and favicons. Brand keywords are monitored as assets.
+                        Generate look-alike domains with <code>dnstwist</code> and check which ones resolve. Review matches alongside your brand keywords.
                     </p>
                 </div>
 
@@ -166,7 +157,7 @@
                     </div>
                     <h3 class="text-xl font-bold text-white mb-3">Breach Intelligence</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Checks monitored email accounts and domains against Have I Been Pwned (HIBP). Breach findings resolve to the matching asset, and domain lookups use HIBP's domain verification.
+                        The optional Have I Been Pwned (HIBP) package checks monitored email addresses and verified domains. It requires a suitable account and administrator approval.
                     </p>
                 </div>
 
@@ -185,7 +176,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
                 <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
                     <h3 class="text-xl font-bold text-white mb-3">DNS Security</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">DNS records, registration expiry (RDAP), certificate transparency logs, live TLS probes and VirusTotal or Shodan evidence. Observed hosts can be promoted to assets after review, and certificates are checked for appearances on foreign addresses.</p>
+                    Review DNS records and certificates served by monitored hosts. Registration expiry checks via RDAP require separate registry approval and are off by default.
                 </div>
                 <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition">
                     <h3 class="text-xl font-bold text-white mb-3">Alerts, Reports and Schedules</h3>
@@ -220,16 +211,16 @@
                         <span class="text-xs text-slate-400">Look-alike domains</span>
                     </div>
                     <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
-                        <span class="block font-semibold text-slate-100 text-sm">Shodan &amp; Netlas</span>
-                        <span class="text-xs text-slate-400">Certificates, titles, favicons</span>
+                        <span class="block font-semibold text-slate-100 text-sm">DNS &amp; TLS</span>
+                        <span class="text-xs text-slate-400">Records and certificates</span>
                     </div>
                     <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
-                        <span class="block font-semibold text-slate-100 text-sm">Have I Been Pwned</span>
-                        <span class="text-xs text-slate-400">Breach leaks</span>
+                        <span class="block font-semibold text-slate-100 text-sm">HIBP (optional)</span>
+                        <span class="text-xs text-slate-400">Breach checks</span>
                     </div>
                     <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
-                        <span class="block font-semibold text-slate-100 text-sm">VirusTotal &amp; RDAP</span>
-                        <span class="text-xs text-slate-400">DNS evidence and expiry</span>
+                        <span class="block font-semibold text-slate-100 text-sm">Licensed feeds (optional)</span>
+                        <span class="text-xs text-slate-400">Operator-supplied snapshots</span>
                     </div>
                 </div>
 
@@ -283,46 +274,63 @@
     </section>
 
     <!-- Quick Start Section -->
-    <section id="install" class="py-20">
+    <section id="install" class="py-20 scroll-mt-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <h2 class="text-xs font-bold text-brand-500 tracking-wider uppercase mb-2">Deploy in Minutes</h2>
-                <p class="text-3xl font-extrabold text-white">Simple Self-Hosted Setup</p>
+                <p class="text-sm font-semibold text-brand-500 mb-2"><a class="hover:underline" href="https://github.com/OpenDRP/opendrp/releases/tag/v0.12.2">Platform release · <time datetime="2026-12-25">25 December 2026</time></a></p>
+                <h2 class="text-3xl font-extrabold text-white">Install OpenDRP 0.12.2</h2>
             </div>
 
-            <div class="bg-slate-900 rounded-2xl border border-slate-800 p-6 shadow-2xl overflow-hidden">
+            <div class="bg-slate-900 rounded-2xl border border-slate-800 p-4 sm:p-6 shadow-2xl overflow-hidden">
                 <div class="flex items-center space-x-2 pb-4 border-b border-slate-800 text-xs text-slate-400 font-mono">
                     <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
                     <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
                     <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
-                    <span class="ml-2">bash — docker compose deployment</span>
+                    <span class="ml-2">Build from source</span>
                 </div>
 
-                <pre class="pt-6 pb-2 px-2 text-sm text-slate-200 overflow-x-auto leading-relaxed"><code><span class="text-slate-400"># 1. Clone the repository</span>
-<span class="text-brand-500">git clone</span> https://github.com/OpenDRP/opendrp.git
+                <pre class="pt-6 pb-2 text-xs sm:text-sm text-slate-200 whitespace-pre-wrap break-words leading-relaxed"><code><span class="text-slate-400"># 1. Check out the release</span>
+<span class="text-brand-500">git clone</span> --branch v0.12.2 <span class="whitespace-nowrap">--depth 1</span> <span class="inline-block max-w-full break-all">https://github.com/OpenDRP/opendrp.git</span>
 <span class="text-brand-500">cd</span> opendrp
 
-<span class="text-slate-400"># 2. Run automated setup wizard (generates CSPRNG secrets)</span>
-<span class="text-brand-500">python</span> setup.py
+<span class="text-slate-400"># 2. Configure a new installation</span>
+<span class="text-brand-500">python</span> setup.py --version 0.12.2
 
-<span class="text-slate-400"># 3. Spin up PostgreSQL 17, Redis, FastAPI backend &amp; React SPA</span>
+<span class="text-slate-400"># 3. Build and start the services</span>
 <span class="text-brand-500">make</span> up</code></pre>
             </div>
 
-            <p class="text-center text-xs text-slate-400 mt-6">
-                Requires Docker Engine with Compose v2.24+. Production environment enforces pinned releases, MFA for admins, and encrypted settings at rest.
-            </p>
+            <div class="mt-6 space-y-4 text-sm leading-relaxed text-slate-300">
+                <p>Use Docker with Linux containers, Compose v2.24 or newer, Git, Make and Python 3.8 or newer. The setup wizard writes your local configuration. Keep the generated secrets private.</p>
+            <p>Prefer published images? After setup, run <code>make pull-prod</code> and <code>docker compose up -d --no-build</code> instead of <code>make up</code>. Follow the <a class="text-brand-500 underline" href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/docs/deployment.md">deployment guide</a> to complete setup.</p>
+                <p><strong class="text-white">Known issue.</strong> The 0.12.2 backend uses Pillow 13.0.0. Some ImageMath operations can stop the process. See <a class="text-brand-500 underline" href="https://github.com/OpenDRP/opendrp/releases/tag/v0.12.2">release notes and the temporary risk decision</a>.</p>
+            </div>
+
+            <div class="mt-10 space-y-4 text-sm leading-relaxed text-slate-300" id="upgrade">
+                <h3 class="text-xl font-bold text-white">Upgrade directly from 0.11.1 to 0.12.2</h3>
+                <p>Review the <a class="text-brand-500 underline" href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/LICENSING.md">new license terms</a> and follow the <a class="text-brand-500 underline" href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/docs/upgrading.md">upgrade and recovery checklist</a>. Skip 0.12.0 and 0.12.1. Neither was a stable platform release.</p>
+                <p>Save the private package directory. Disable and remove old add-ons on the previous installation. Stop writes and verify a backup of the database, reports, configuration and keys before upgrading. To roll back, restore that snapshot in a separate environment.</p>
+                <h3 class="text-xl font-bold text-white">Optional connectors</h3>
+                <p>Install each 0.2.0 package separately and approve it again. Check the release files and verify the catalog checksum independently.</p>
+                <ul class="flex flex-wrap gap-4 text-brand-500 underline">
+                    <li><a href="https://github.com/OpenDRP/opendrp-connectors/releases/tag/hibp-v0.2.0">HIBP</a></li>
+                    <li><a href="https://github.com/OpenDRP/opendrp-connectors/releases/tag/urlhaus-v0.2.0">URLhaus</a></li>
+                    <li><a href="https://github.com/OpenDRP/opendrp-connectors/releases/tag/openphish-v0.2.0">OpenPhish</a></li>
+                    <li><a href="https://github.com/OpenDRP/opendrp-connectors/releases/tag/ransomware-live-v0.2.0">Ransomware.live</a></li>
+                </ul>
+                <p>The <a class="text-brand-500 underline" href="https://github.com/OpenDRP/opendrp/releases/tag/sdk-v0.12.0">Connector SDK 0.12.0</a> and these 0.2.0 packages use ELv2 for original OpenDRP code. Earlier releases retain their own terms. You need separate permission for provider services and data.</p>
+            </div>
 
             <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
-                <a href="https://github.com/OpenDRP/opendrp/blob/main/docs/deployment.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
+                <a href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/docs/deployment.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
                     <span class="block font-semibold text-slate-100 mb-1">Deployment guide</span>
                     <span class="text-slate-400 text-xs">Production setup and verification</span>
                 </a>
-                <a href="https://github.com/OpenDRP/opendrp/blob/main/docs/api.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
+                <a href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/docs/api.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
                     <span class="block font-semibold text-slate-100 mb-1">API reference</span>
                     <span class="text-slate-400 text-xs">Routes, methods and required roles</span>
                 </a>
-                <a href="https://github.com/OpenDRP/opendrp/blob/main/docs/security.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
+                <a href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/docs/security.md" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-xl p-5 transition">
                     <span class="block font-semibold text-slate-100 mb-1">Security model</span>
                     <span class="text-slate-400 text-xs">What is enforced and what operators verify</span>
                 </a>
@@ -334,18 +342,23 @@
 
     <!-- Footer -->
     <footer class="bg-slate-950 border-t border-slate-800 py-12 text-slate-400 text-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-            <div class="flex items-center space-x-3">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+            <div class="flex flex-wrap items-center gap-3">
                 <div class="w-7 h-7 rounded-lg bg-brand-500 flex items-center justify-center">
                     <svg aria-hidden="true" focusable="false" class="w-4 h-4 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                     </svg>
                 </div>
                 <span class="font-bold text-white text-base">OpenDRP</span>
-                <span class="text-xs text-slate-400">© 2026 OpenDRP Project. AGPL-3.0 Licensed.</span>
+                <div class="w-full text-xs leading-relaxed space-y-2">
+                    <p>OpenDRP 0.12.2 &middot; <a class="text-brand-500 underline" href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/LICENSE">Elastic License 2.0</a> covers original platform material.
+                        <a class="text-brand-500 underline" href="https://github.com/OpenDRP/opendrp/blob/v0.12.2/THIRD_PARTY_NOTICES.md">Product third-party notices</a></p>
+                    <p>Earlier AGPL releases, including <a class="text-brand-500 underline" href="https://github.com/OpenDRP/opendrp/blob/v0.11.1/LICENSE">OpenDRP 0.11.1</a>, retain their original terms.</p>
+                    <p><a class="text-brand-500 underline" href="/notices.html">Website notices</a></p>
+                </div>
             </div>
 
-            <div class="flex items-center space-x-6 text-xs font-medium">
+            <div class="flex flex-wrap justify-center gap-4 text-xs font-medium">
                 <a href="https://demo.opendrp.dev" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Live Demo</a>
                 <a href="mailto:info@opendrp.dev" class="hover:text-white transition">info@opendrp.dev</a>
                 <a href="https://t.me/opendrp" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Telegram</a>
